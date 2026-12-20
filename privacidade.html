@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade · Content Network AI</title>
+<meta name="description" content="Política de Privacidade do Content Network AI: permissões do YouTube, dados lidos e guardados, retenção, compartilhamento e como revogar o acesso.">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f4f1ea;
+    color: #1f2328;
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+  }
+  main { max-width: 820px; margin: 0 auto; padding: 48px 24px 64px; }
+  .marca { font-size: 0.85rem; letter-spacing: 0.12em; text-transform: uppercase; color: #6b6154; margin: 0 0 24px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+  .data { color: #6b6154; margin: 0 0 36px; }
+  h2 { font-size: 1.18rem; margin: 38px 0 10px; padding-bottom: 6px; border-bottom: 1px solid #ddd6c8; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin: 7px 0; }
+  a { color: #0b57a4; text-underline-offset: 2px; overflow-wrap: anywhere; }
+  a:hover { color: #073b6f; }
+  code { background: #eae4d8; border-radius: 4px; padding: 1px 5px; font-size: 0.92em; }
+  .destaque {
+    background: #fffdf8;
+    border: 1px solid #ddd6c8;
+    border-left: 4px solid #0b57a4;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 0 0 18px;
+  }
+  footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid #ddd6c8; color: #6b6154; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <p class="marca">Content Network AI</p>
+  <h1>Política de Privacidade</h1>
+  <p class="data">Última atualização: 20 de dezembro de 2026</p>
+
+  <p>O Content Network AI é uma ferramenta de uso próprio do operador. Ela roda no computador dele e acessa apenas os canais do YouTube do próprio operador por meio dos Serviços de API do YouTube. Esta política explica quais permissões são pedidas, quais dados são lidos e guardados, onde ficam, por quanto tempo e com quem são compartilhados.</p>
+
+  <h2>1. Permissões do Google/YouTube pedidas</h2>
+  <p>Ao conectar uma conta do YouTube, a ferramenta pede três permissões (escopos):</p>
+  <ul>
+    <li><code>youtube.upload</code> — enviar vídeos para os canais do YouTube do próprio operador.</li>
+    <li><code>youtube.readonly</code> — ler os dados desses canais e vídeos: informações do canal, inscritos, visualizações, status e metadados dos vídeos.</li>
+    <li><code>youtube.force-ssl</code> — atualizar os próprios vídeos (título, descrição, privacidade e agendamento) e ler recursos protegidos da conta; a comunicação com o Google é feita por HTTPS.</li>
+  </ul>
+  <p>Esses são os únicos escopos do Google solicitados.</p>
+
+  <h2>2. Dados lidos do YouTube</h2>
+  <ul>
+    <li><strong>Conta e canal conectados:</strong> identificador do canal, nome ou handle exibido, número de inscritos, visualizações totais e quantidade de vídeos.</li>
+    <li><strong>Vídeos do operador:</strong> identificador, título, descrição, tags, duração, status de privacidade, restrições por região, data de publicação ou agendamento e contadores de visualizações, curtidas e comentários.</li>
+    <li><strong>Vídeos públicos de outros canais, para descobrir material:</strong> identificador, título, descrição, tags, duração, estatísticas públicas, idioma e categorias. Essa pesquisa pública usa uma chave de API e não acessa a conta de ninguém.</li>
+  </ul>
+  <p>Os vídeos e áudios baixados para gerar os cortes são usados apenas para processamento local.</p>
+
+  <h2>3. Dados guardados e onde ficam</h2>
+  <p>Tudo é guardado no computador do operador, em arquivos locais e no banco de dados local da ferramenta:</p>
+  <ul>
+    <li>Tokens de acesso e de atualização (OAuth) da conta do YouTube e os dados do cliente OAuth, em arquivos locais.</li>
+    <li>Cookies de sessão do navegador usados no YouTube Studio, quando o operador escolhe esse modo de publicação.</li>
+    <li>Informações do canal, dos vídeos publicados e dos vídeos descobertos, com o histórico datado de métricas (visualizações, curtidas e comentários).</li>
+    <li>Transcrições, legendas e cortes gerados a partir dos vídeos.</li>
+    <li>Cópias de segurança do banco de dados, quando o operador as faz.</li>
+  </ul>
+  <p>A ferramenta não hospeda esses dados em servidor próprio na internet. Em relação aos dados do YouTube, as saídas para a internet são as chamadas ao Google/YouTube e ao provedor de IA descrito no item 5.</p>
+
+  <h2>4. Por quanto tempo os dados ficam guardados</h2>
+  <ul>
+    <li><strong>Tokens de acesso:</strong> até o operador revogar o acesso no Google ou apagar os arquivos.</li>
+    <li><strong>Registros do banco de dados, transcrições e cópias de segurança:</strong> sem expiração automática; ficam até o operador apagá-los.</li>
+    <li><strong>Vídeos, áudios e arquivos intermediários:</strong> a limpeza automática da ferramenta remove o que tem mais de 14 dias e não está mais em uso.</li>
+  </ul>
+
+  <h2>5. Compartilhamento</h2>
+  <p>Os dados não são vendidos e não são usados para publicidade. Eles são compartilhados apenas com:</p>
+  <ul>
+    <li><strong>Google/YouTube</strong>, por meio dos Serviços de API do YouTube, para ler e publicar nos canais do operador.</li>
+    <li><strong>Provedor de IA: NVIDIA</strong>, pela API compatível com OpenAI (modelo Nemotron). Apenas texto é enviado, para gerar título, descrição e hashtags e para traduzir legendas: o trecho transcrito do vídeo, o contexto anterior e posterior, a duração, o idioma e orientações editoriais. Tokens de acesso, identificadores de conta do YouTube, identificadores de vídeo, métricas e arquivos de vídeo não são enviados.</li>
+    <li><strong>Postiz</strong>, quando usado como intermediário de publicação: por padrão ele roda no próprio computador do operador, como serviço local.</li>
+  </ul>
+  <p>Também pode haver acesso de terceiros quando exigido por lei.</p>
+
+  <h2>6. Uso limitado e Política de Dados do Usuário do Google</h2>
+  <div class="destaque">
+    <p>O uso das informações recebidas das APIs do Google pelo Content Network AI está de acordo com a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado.</p>
+  </div>
+  <p>Essas informações são usadas apenas para fornecer e melhorar os recursos visíveis do aplicativo descritos nesta política. Elas não são vendidas, não são usadas para publicidade e não são transferidas a terceiros, exceto quando necessário para fornecer o recurso, quando exigido por lei ou em caso de fusão, aquisição ou venda de ativos.</p>
+
+  <h2>7. Como revogar o acesso</h2>
+  <p>Acesse <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>, encontre o Content Network AI e remova o acesso. Depois, apague também os tokens guardados no computador do operador.</p>
+
+  <h2>8. Como pedir a exclusão dos dados</h2>
+  <p>Abra uma issue em <a href="https://github.com/brunolahm2-oss/content-network-ai/issues">github.com/brunolahm2-oss/content-network-ai/issues</a> descrevendo o pedido. O operador apaga os registros locais correspondentes e, quando aplicável, orienta a revogação no Google. Como a ferramenta é de uso próprio, também é possível apagar tudo diretamente no computador onde ela roda.</p>
+
+  <h2>9. Links úteis</h2>
+  <ul>
+    <li><a href="https://policies.google.com/privacy">Política de Privacidade do Google</a></li>
+    <li><a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a></li>
+    <li><a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">Termos dos Serviços de API do YouTube</a></li>
+    <li><a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a></li>
+  </ul>
+
+  <h2>10. Contato</h2>
+  <p>Dúvidas ou pedidos: as issues do repositório.</p>
+
+  <footer>
+    <p>Content Network AI · Esta página é estática e não usa cookies, scripts ou rastreadores.</p>
+    <p><a href="index.html">Voltar ao início</a></p>
+  </footer>
+</main>
+</body>
+</html>
